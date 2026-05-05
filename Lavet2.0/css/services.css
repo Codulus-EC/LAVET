@@ -1,0 +1,388 @@
+.services-page-main {
+    min-height: 100vh;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.header__link--active {
+    color: #9440d5;
+}
+
+.services-hero {
+    position: relative;
+    min-height: 100vh;
+    margin-top: 0;
+    padding: 1050px 20px 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: url("../images/bg-price.png") center 65% / cover no-repeat;
+}
+
+.services-hero__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: rgba(24, 28, 34, 0.58);
+}
+
+.services-hero__content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.services-hero__title {
+    margin: 0 0 16px;
+    font-size: 92px;
+    font-weight: 700;
+    line-height: 1;
+    color: #ffffff;
+}
+
+.services-hero__subtitle {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.animal-section {
+    position: relative;
+    padding: 90px 20px 120px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.animal-section:nth-of-type(odd) {
+    background: #ffffff;
+}
+
+.animal-section:nth-of-type(even) {
+    background: #f8f8f8;
+}
+
+.animal-section__container {
+    position: relative;
+    width: 100%;
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+.animal-section__title {
+    position: relative;
+    z-index: 3;
+    margin: 0 0 20px;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    color: #101010;
+}
+
+.animal-section__divider {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto 56px;
+    border-top: 5px dashed #b1b1b1;
+}
+
+.animal-section__layout {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: minmax(330px, 380px) minmax(330px, 380px);
+    justify-content: center;
+    gap: 42px 120px;
+    min-height: 780px;
+}
+
+.animal-section__bg {
+    position: absolute;
+    left: 50%;
+    top: 52%;
+    z-index: 1;
+    max-width: none;
+    height: auto;
+    object-fit: contain;
+    opacity: 0.13;
+    pointer-events: none;
+    user-select: none;
+    transform: translate(-50%, -50%);
+    filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.12));
+}
+
+.animal-section__bg--cat {
+    width: 940px;
+}
+
+.animal-section__bg--dog {
+    width: 470px;
+}
+
+.animal-section__bg--bird {
+    width: 590px;
+}
+
+.service-group {
+    position: relative;
+    z-index: 4;
+}
+
+.service-group__title {
+    margin: 0 0 22px;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.08;
+    color: #333333;
+}
+
+.service-group__list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.service-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 58px;
+    padding: 0 20px;
+    border: 3px solid #b9b9b9;
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.16);
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.18;
+    text-align: left;
+    color: #505050;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.service-btn:hover {
+    transform: translateY(-2px);
+    border-color: #9440d5;
+    color: #9440d5;
+    box-shadow: 0 8px 18px rgba(148, 64, 213, 0.2);
+}
+
+.service-btn span {
+    width: 0;
+    height: 0;
+    margin-left: 12px;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 14px solid #d9d9d9;
+    flex-shrink: 0;
+    transition: border-left-color 0.2s ease;
+}
+
+.service-btn:hover span {
+    border-left-color: #9440d5;
+}
+
+@media (max-width: 1200px) {
+    .services-hero {
+        min-height: 760px;
+        padding: 170px 20px 70px;
+    }
+
+    .services-hero__title {
+        font-size: 76px;
+    }
+
+    .services-hero__subtitle {
+        font-size: 28px;
+    }
+
+    .animal-section__layout {
+        grid-template-columns: 360px 360px;
+        gap: 36px 70px;
+    }
+
+    .animal-section__bg--cat {
+        width: 360px;
+    }
+
+    .animal-section__bg--dog {
+        width: 390px;
+    }
+
+    .animal-section__bg--bird {
+        width: 320px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .services-hero {
+        margin-top: 0;
+        min-height: 620px;
+        padding: 120px 20px 70px;
+    }
+}
+
+@media (max-width: 900px) {
+    .services-hero {
+        min-height: 540px;
+        padding: 90px 18px 60px;
+    }
+
+    .services-hero__title {
+        font-size: 56px;
+    }
+
+    .services-hero__subtitle {
+        font-size: 22px;
+    }
+
+    .animal-section {
+        padding: 70px 16px 90px;
+    }
+
+    .animal-section__title {
+        font-size: 48px;
+    }
+
+    .animal-section__layout {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin: 0 auto;
+        gap: 34px;
+        min-height: auto;
+        padding-top: 240px;
+    }
+
+    .animal-section__bg {
+        top: 130px;
+        transform: translateX(-50%);
+    }
+
+    .animal-section__bg--cat {
+        width: 300px;
+    }
+
+    .animal-section__bg--dog {
+        width: 320px;
+    }
+
+    .animal-section__bg--bird {
+        width: 260px;
+    }
+
+    .service-group__title {
+        font-size: 34px;
+    }
+
+    .service-btn {
+        min-height: 54px;
+        padding: 0 18px;
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 600px) {
+    .services-hero {
+        min-height: 460px;
+    }
+
+    .services-hero__title {
+        font-size: 44px;
+    }
+
+    .services-hero__subtitle {
+        font-size: 18px;
+    }
+
+    .animal-section__title {
+        font-size: 36px;
+    }
+
+    .animal-section__divider {
+        border-top-width: 4px;
+    }
+
+    .animal-section__layout {
+        padding-top: 190px;
+    }
+
+    .animal-section__bg--cat {
+        width: 250px;
+    }
+
+    .animal-section__bg--dog {
+        width: 270px;
+    }
+
+    .animal-section__bg--bird {
+        width: 220px;
+    }
+
+    .service-group__title {
+        font-size: 28px;
+    }
+
+    .service-btn {
+        min-height: 50px;
+        border-radius: 16px;
+        font-size: 16px;
+    }
+
+    .service-btn span {
+        border-top-width: 9px;
+        border-bottom-width: 9px;
+        border-left-width: 12px;
+    }
+}
+.services-hero {
+    position: relative;
+    min-height: 100vh;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.52), rgba(0, 0, 0, 0.52)),
+        url("../images/bg-price.png");
+    background-position: center 5%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.services-hero__overlay {
+    display: none;
+}
+
+.services-hero__content {
+    position: relative;
+    z-index: 2;
+    margin-top: 110px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.services-hero__title {
+    margin: 0 0 14px;
+    font-size: 82px;
+    font-weight: 700;
+    line-height: 1;
+    color: #ffffff;
+}
+
+.services-hero__subtitle {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #ffffff;
+}

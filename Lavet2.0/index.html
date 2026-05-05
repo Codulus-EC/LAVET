@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛАВЕТ.РФ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__shell">
+            <div class="header__full">
+                <div class="header__top">
+                    <div class="header__brand">
+                        <img class="header__logo" src="images/logo.png" alt="ЛАВЕТ">
+
+                        <p class="header__slogan">
+                            Животные,<br>
+                            наш приоритет!
+                        </p>
+                    </div>
+
+                    <p class="header__address">
+                        •Воронеж, улица 20-летия Октября, 105/1 - Ежедневно 9:00-21:00•
+                    </p>
+
+                    <div class="header__contacts">
+                        <div class="header__phone-icon">
+                            <img src="images/phone.png" alt="Телефон">
+                        </div>
+
+                        <div class="header__phones">
+                            <a class="header__phone header__phone--muted" href="tel:+79529573120">
+                                +7 952 957 - 31 - 20
+                            </a>
+                            <a class="header__phone header__phone--main" href="tel:+74732400120">
+                                +7 (473) 2-400-120
+                            </a>
+                            <a class="header__phone header__phone--muted" href="tel:+79529509085">
+                                +7 952 950 - 90 - 85
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="header__line"></div>
+            </div>
+
+            <div class="header__bottom">
+                <nav class="header__nav" aria-label="Главное меню">
+                    <a href="#hero" class="header__link">Главная</a>
+                    <a href="services.html" class="header__link">Услуги</a>
+                    <a href="articles.html" class="header__link">Статьи</a>
+                    <a href="#specialists" class="header__link">Специалисты</a>
+                    <a href="about.html" class="header__link">О нас</a>
+                    <a href="#contacts" class="header__link">Контакты</a>
+                </nav>
+
+                <div class="header__mini">
+                    <span class="header__mini-address">
+                        •Воронеж, улица 20-летия Октября, 105/1
+                    </span>
+
+                    <a class="header__mini-phone" href="tel:+74732400120">
+                        <img src="images/phone.png" alt="Телефон">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="hero" id="hero">
+            <div class="hero__overlay"></div>
+
+            <button class="hero__arrow hero__arrow--left" type="button" aria-label="Предыдущий слайд">
+                ‹
+            </button>
+            <button class="hero__arrow hero__arrow--right" type="button" aria-label="Следующий слайд">
+                ›
+            </button>
+
+            <div class="hero__content">
+                <p class="hero__label">Общая информация</p>
+
+                <h1 class="hero__title">ЛАВЕТ.РФ</h1>
+
+                <p class="hero__subtitle">
+                    Качественно лечим<br>
+                    ваших маленьких<br>
+                    друзей с 1997 года!
+                </p>
+
+                <a class="hero__button" href="#contacts">
+                    Связаться с нами<br>
+                    уже сейчас!
+                </a>
+            </div>
+
+            <div class="hero__dots">
+                <button class="hero__dot hero__dot--active" type="button" aria-label="Слайд 1"></button>
+                <button class="hero__dot" type="button" aria-label="Слайд 2"></button>
+                <button class="hero__dot" type="button" aria-label="Слайд 3"></button>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="services__container">
+                <h2 class="services__title">Наши услуги</h2>
+
+                <div class="services__list">
+                    <article class="service-row service-row--cat">
+                        <img class="service-row__image service-row__image--cat" src="images/cat.png" alt="Кошка">
+
+                        <div class="service-row__content">
+                            <div class="service-row__chips">
+                                <button class="service-chip service-chip--wide" type="button" data-service="Вакцинация кошек" data-price="500 рублей">
+                                    Вакцинация кошек<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Чипирование" data-price="500 рублей">
+                                    Чипирование<span></span>
+                                </button>
+                                <button class="service-chip service-chip--wide" type="button" data-service="Стерилизация кошек" data-price="500 рублей">
+                                    Стерилизация кошек<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Осмотр кошки" data-price="500 рублей">
+                                    Осмотр<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Осмотр кошки" data-price="500 рублей">
+                                    Осмотр<span></span>
+                                </button>
+                                <button class="service-chip service-chip--wide" type="button" data-service="Стерилизация кошек" data-price="500 рублей">
+                                    Стерилизация кошек<span></span>
+                                </button>
+                                <button class="service-chip service-chip--wide" type="button" data-service="Лечение кишечника" data-price="500 рублей">
+                                    Лечение кишечника<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Стерилизация" data-price="500 рублей">
+                                    Стерилизация<span></span>
+                                </button>
+                            </div>
+
+                            <a class="service-row__all" href="services.html#cats">Все услуги</a>
+                        </div>
+                    </article>
+
+                    <article class="service-row service-row--dog">
+                        <div class="service-row__content">
+                            <div class="service-row__chips">
+                                <button class="service-chip service-chip--wide" type="button" data-service="Вакцинация собак" data-price="500 рублей">
+                                    Вакцинация собак<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Чипирование" data-price="500 рублей">
+                                    Чипирование<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Осмотр собаки" data-price="500 рублей">
+                                    Осмотр<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Стерилизация" data-price="500 рублей">
+                                    Стерилизация<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Осмотр собаки" data-price="500 рублей">
+                                    Осмотр<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Кастрация" data-price="500 рублей">
+                                    Кастрация<span></span>
+                                </button>
+                                <button class="service-chip service-chip--wide" type="button" data-service="Лечение кишечника" data-price="500 рублей">
+                                    Лечение кишечника<span></span>
+                                </button>
+                            </div>
+
+                            <a class="service-row__all" href="services.html#dogs">Все услуги</a>
+                        </div>
+
+                        <img class="service-row__image service-row__image--dog" src="images/dog.png" alt="Собака">
+                    </article>
+
+                    <article class="service-row service-row--bird">
+                        <img class="service-row__image service-row__image--bird" src="images/bird.png" alt="Попугай">
+
+                        <div class="service-row__content">
+                            <div class="service-row__chips">
+                                <button class="service-chip service-chip--wide" type="button" data-service="Вакцинация экзотических животных" data-price="500 рублей">
+                                    Вакцинация<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Чипирование" data-price="500 рублей">
+                                    Чипирование<span></span>
+                                </button>
+                                <button class="service-chip service-chip--wide" type="button" data-service="Стерилизация экзотических животных" data-price="500 рублей">
+                                    Стерилизация<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Осмотр экзотического животного" data-price="500 рублей">
+                                    Осмотр<span></span>
+                                </button>
+                                <button class="service-chip service-chip--wide" type="button" data-service="Лечение кишечника" data-price="500 рублей">
+                                    Лечение кишечника<span></span>
+                                </button>
+                                <button class="service-chip" type="button" data-service="Консультация" data-price="500 рублей">
+                                    Консультация<span></span>
+                                </button>
+                            </div>
+
+                            <a class="service-row__all" href="services.html#birds">Все услуги</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="specialists" id="specialists">
+            <h2 class="specialists__title">
+                Специалисты<br>
+                клиники
+            </h2>
+
+            <div class="specialists__carousel">
+                <div class="specialists__top">
+                    <button class="specialists__arrow specialists__arrow--left" type="button">‹</button>
+                    <div class="specialists__line"></div>
+                    <button class="specialists__arrow specialists__arrow--right" type="button">›</button>
+                </div>
+
+                <div class="specialists__stage">
+                    <article class="specialist-card">
+                        <img src="images/doctor-1.jpg" alt="Врач" class="specialist-card__image">
+                        <div class="specialist-card__body">
+                            <h3>Терапевт</h3>
+                            <p>Анна Сергеевна<br>Морозова</p>
+                        </div>
+                    </article>
+
+                    <article class="specialist-card">
+                        <img src="images/doctor-1.jpg" alt="Врач" class="specialist-card__image">
+                        <div class="specialist-card__body">
+                            <h3>Медбрат</h3>
+                            <p>Александр Иванович<br>Лесников</p>
+                        </div>
+                    </article>
+
+                    <article class="specialist-card">
+                        <img src="images/doctor-1.jpg" alt="Врач" class="specialist-card__image">
+                        <div class="specialist-card__body">
+                            <h3>Главврач</h3>
+                            <p>Александр Иванович<br>Лесников</p>
+                        </div>
+                    </article>
+
+                    <article class="specialist-card">
+                        <img src="images/doctor-1.jpg" alt="Врач" class="specialist-card__image">
+                        <div class="specialist-card__body">
+                            <h3>Медбрат</h3>
+                            <p>Александр Иванович<br>Лесников</p>
+                        </div>
+                    </article>
+
+                    <article class="specialist-card">
+                        <img src="images/doctor-1.jpg" alt="Врач" class="specialist-card__image">
+                        <div class="specialist-card__body">
+                            <h3>Хирург</h3>
+                            <p>Екатерина Павловна<br>Соколова</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="specialists__dots">
+                    <button class="specialists__dot" type="button"></button>
+                    <button class="specialists__dot" type="button"></button>
+                    <button class="specialists__dot" type="button"></button>
+                    <button class="specialists__dot" type="button"></button>
+                    <button class="specialists__dot" type="button"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="articles" id="articles">
+            <h2 class="articles__title">Статьи</h2>
+
+            <div class="articles__stack">
+                <button class="articles__arrow articles__arrow--left" type="button">‹</button>
+                <button class="articles__arrow articles__arrow--right" type="button">›</button>
+
+                <div class="articles__cards">
+                    <article class="article-card">
+                        <div class="article-card__top"><span>- апреля 13, 2026</span><span>↗</span></div>
+                        <h3>Как быть котом?</h3>
+                        <p>Краткая статья о поведении кошек, привычках домашних питомцев и базовом уходе за ними.</p>
+                        <div class="article-card__bottom"><a href="#"></a><a href="#"></a></div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__top"><span>- апреля 13, 2026</span><span>↗</span></div>
+                        <h3>Туберкулез у кошек</h3>
+                        <p>Разбираем симптомы, диагностику, особенности заболевания и причины своевременного обращения.</p>
+                        <div class="article-card__bottom"><a href="#"></a><a href="#"></a></div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__top"><span>- апреля 13, 2026</span><span>↗</span></div>
+                        <h3>Домашние питомцы и дети</h3>
+                        <p>Домашние питомцы не замещают детей, а могут помогать семье и создавать атмосферу заботы.</p>
+                        <div class="article-card__bottom"><a href="#"></a><a href="#"></a></div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__top"><span>- апреля 13, 2026</span><span>↗</span></div>
+                        <h3>Вакцинация животных</h3>
+                        <p>Когда делать прививки, зачем нужен график вакцинации и почему нельзя откладывать профилактику.</p>
+                        <div class="article-card__bottom"><a href="#"></a><a href="#"></a></div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__top"><span>- апреля 13, 2026</span><span>↗</span></div>
+                        <h3>Уход за пожилыми питомцами</h3>
+                        <p>Что меняется с возрастом и как вовремя заметить проблемы со здоровьем.</p>
+                        <div class="article-card__bottom"><a href="#"></a><a href="#"></a></div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="articles__footer">
+                <span></span>
+                <a href="articles.html">Смотреть все статьи</a>
+                <span></span>
+            </div>
+        </section>
+
+        <section class="contact-banner" id="questions">
+            <div class="contact-banner__overlay"></div>
+
+            <div class="contact-banner__content">
+                <h2>Остались вопросы?</h2>
+                <p>Ответим на все!</p>
+
+                <a href="#contacts">
+                    Связаться с нами<br>
+                    уже сейчас!
+                </a>
+            </div>
+        </section>
+
+        <section class="contacts" id="contacts">
+            <div class="contacts__card">
+                <div class="contacts__info">
+                    <h2>Наши контакты</h2>
+
+                    <p class="contacts__address">
+                        Воронеж, улица 20-летия Октября, 105/1
+                    </p>
+
+                    <h3>Время работы:</h3>
+                    <p>
+                        каждый день <span>09:00 - 21:00</span><br>
+                        или же пока не завершим последний прием
+                    </p>
+
+                    <h3>Номера телефонов:</h3>
+                    <div class="contacts__phones">
+                        <a href="tel:+79529573120">+7 952 957 - 31 - 20</a>
+                        <a href="tel:+74732400120">+7 (473) 2-400-120</a>
+                        <a href="tel:+79529509085">+7 952 950 - 90 - 85</a>
+                    </div>
+
+                    <h3>Почта:</h3>
+                    <a class="contacts__mail" href="mailto:lavet@ex.ru">lavet@ex.ru</a>
+
+                    <h3>Наши соцсети:</h3>
+                    <div class="contacts__socials">
+                        <a href="https://vk.com/lavetsu" target="_blank" rel="noopener noreferrer">
+                            <img src="images/vkontakte.png" alt="ВКонтакте">
+                        </a>
+                        <a href="https://dzen.ru/lai" target="_blank" rel="noopener noreferrer">
+                            <img src="images/dzen.png" alt="Дзен">
+                        </a>
+                        <a href="https://t.me/s/lvtsu" target="_blank" rel="noopener noreferrer">
+                            <img src="images/telegram.png" alt="Telegram">
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer">
+                            <img src="images/max.jpg" alt="MAX">
+                        </a>
+                    </div>
+
+                    <p class="contacts__note">Здесь куча всего интересного!</p>
+                </div>
+
+                <div class="contacts__map-wrap">
+                    <div class="contacts__map-line"></div>
+
+                    <div class="contacts__map-frame">
+                        <iframe
+                            class="contacts__map"
+                            src="https://yandex.ru/map-widget/v1/?mode=search&text=Lavet%20%D0%B2%D0%B5%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0%2C%20%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2020-%D0%BB%D0%B5%D1%82%D0%B8%D1%8F%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%2C%20105%2F1&z=18"
+                            allowfullscreen
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <p class="contacts__copy">ЛАВЕТ ООО 2026 ©</p>
+        </section>
+    </main>
+
+    <div class="service-modal" id="serviceModal" aria-hidden="true">
+    <div class="service-modal__overlay"></div>
+
+    <div class="service-modal__window" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+        <button class="service-modal__close" type="button" aria-label="Закрыть">×</button>
+
+        <p class="service-modal__label">Запись на услугу</p>
+
+        <h2 class="service-modal__title" id="serviceModalTitle">
+            <span class="service-modal__service">Название услуги</span>
+        </h2>
+
+        <p class="service-modal__price">
+            Стоимость: <span class="service-modal__cost">500 рублей</span>
+        </p>
+
+        <p class="service-modal__text">
+            Оставьте заявку или свяжитесь с нами по телефону, и мы поможем подобрать удобное время приёма.
+        </p>
+
+        <a class="service-modal__phone" href="tel:+74732400120">
+            +7 (473) 2-400-120
+        </a>
+
+        <div class="service-modal__actions">
+            <a class="service-modal__btn service-modal__btn--primary" href="#contacts">
+                Продолжить запись
+            </a>
+
+            <a class="service-modal__btn service-modal__btn--secondary" href="tel:+74732400120">
+                Позвонить
+            </a>
+        </div>
+    </div>
+</div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
